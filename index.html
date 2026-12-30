@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SheetMint Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #ffffff;
+        --text: #37352f;
+        --text-sec: rgba(55, 53, 47, 0.72);
+        --text-muted: rgba(55, 53, 47, 0.5);
+        --code-bg: #f7f6f3;
+        --border: rgba(55, 53, 47, 0.14);
+        --accent: #0f7b53;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #191919;
+          --text: rgba(255, 255, 255, 0.9);
+          --text-sec: rgba(255, 255, 255, 0.68);
+          --text-muted: rgba(255, 255, 255, 0.46);
+          --code-bg: #262626;
+          --border: rgba(255, 255, 255, 0.12);
+          --accent: #4cc38a;
+        }
+      }
+      body {
+        margin: 0;
+        padding: 48px 20px 64px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.65;
+      }
+      main {
+        max-width: 680px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 28px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        margin: 0 0 8px;
+      }
+      h2 {
+        font-size: 17px;
+        font-weight: 600;
+        margin: 30px 0 8px;
+      }
+      p, li {
+        color: var(--text-sec);
+        font-size: 15px;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      code {
+        background: var(--code-bg);
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 13px;
+        color: var(--text);
+      }
+      .meta {
+        font-size: 13px;
+        color: var(--text-muted);
+        margin-bottom: 24px;
+      }
+      .disclaimer {
+        margin-top: 36px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+        font-size: 13px;
+        color: var(--text-muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>SheetMint Privacy Policy</h1>
+      <p class="meta">Last updated December 2026. Contact: <a href="mailto:aklab.app@gmail.com">aklab.app@gmail.com</a></p>
+
+      <p>
+        SheetMint is a Chrome extension that exports Notion tables and databases to Excel (.xlsx),
+        Google Sheets (clipboard TSV), or UTF-8 CSV.
+      </p>
+
+      <h2>What SheetMint collects</h2>
+      <p>
+        SheetMint has no server of its own. It doesn't collect, sell, or upload your Notion pages,
+        table contents, browsing history, or login details. Reading your table and building the
+        exported file happen entirely inside your browser.
+      </p>
+
+      <h2>What stays in your browser</h2>
+      <p>Everything SheetMint saves lives locally in <code>chrome.storage.local</code>:</p>
+      <ul>
+        <li>Total exports completed and total rows exported</li>
+        <li>How many of your 5 free exports you've used</li>
+        <li>Your checkbox preference for adding a Notion page link column</li>
+        <li>A cached check of whether you've unlocked Lifetime access and when it was last refreshed</li>
+        <li>Up to 50 recent export entries (table title, file format, row and column counts, and timestamp)</li>
+      </ul>
+      <p>Cell values and page links from your Notion tables are never saved to storage.</p>
+
+      <h2>Payments</h2>
+      <p>
+        If you buy the optional $19 one-time Lifetime upgrade,
+        <a href="https://extensionpay.com/privacy">ExtensionPay</a> and
+        <a href="https://stripe.com/privacy">Stripe</a> handle checkout and confirm your purchase.
+        SheetMint never sees or stores your card details.
+      </p>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li><code>storage</code> lets SheetMint save your counts, preferences, recent export metadata, and payment status locally in Chrome.</li>
+        <li><code>https://app.notion.com/*</code>, <code>https://www.notion.so/*</code>, <code>https://*.notion.so/*</code>, and <code>https://*.notion.site/*</code> let the extension detect tables and read the active view when you run an export. The launcher stays hidden when no table is on the page.</li>
+        <li><code>https://extensionpay.com/*</code> lets ExtensionPay notice when checkout or purchase restore finishes so SheetMint unlocks automatically.</li>
+      </ul>
+
+      <h2>Deleting your data</h2>
+      <p>
+        Open the SheetMint toolbar popup and click Clear (then Confirm clear) in Recent exports to
+        wipe that list. Removing SheetMint from Chrome deletes everything else it stored.
+      </p>
+
+      <p class="disclaimer">
+        SheetMint is not affiliated with, endorsed by, or sponsored by Notion Labs, Inc.
+      </p>
+    </main>
+  </body>
+</html>
